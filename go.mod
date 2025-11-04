@@ -1,4 +1,4 @@
-module example.com/gold
+module github.com/jackbarry24/gold
 
 go 1.24.1
 
