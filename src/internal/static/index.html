@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Gold Dashboard</h1>
+            <p class="subtitle">Process Manager & Hot Reload</p>
+        </header>
+        <div id="jobs-container" class="jobs-grid">
+            <div class="empty-state">Loading jobs...</div>
+        </div>
+    </div>
+
+    <div id="logs-modal" class="logs-modal" style="display: none;">
+        <div class="logs-modal-content">
+            <div class="logs-modal-header">
+                <h2 id="logs-modal-title">Logs</h2>
+                <button id="logs-modal-close" class="logs-modal-close">×</button>
+            </div>
+            <div id="logs-content" class="logs-content"></div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
